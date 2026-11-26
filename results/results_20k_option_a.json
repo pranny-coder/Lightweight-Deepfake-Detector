@@ -1,0 +1,43 @@
+{
+  "HGB_tuned": {
+    "val_auc": 0.8661657777777778,
+    "test_auc": 0.8663177777777776,
+    "test_acc": 0.784,
+    "params": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 127,
+      "min_samples_leaf": 20,
+      "l2_regularization": 1.0
+    }
+  },
+  "MLP_tuned": {
+    "val_auc": 0.8782986666666667,
+    "test_auc": 0.8782413333333333,
+    "test_acc": 0.8016666666666666,
+    "params": {
+      "hidden_layer_sizes": [
+        256,
+        128
+      ],
+      "alpha": 0.0001
+    }
+  },
+  "ExtraTrees_tuned": {
+    "val_auc": 0.8012308888888889,
+    "test_auc": 0.8079575555555555,
+    "test_acc": 0.7283333333333334,
+    "params": {
+      "n_estimators": 300,
+      "max_features": 0.3,
+      "max_depth": null
+    }
+  },
+  "Stack_meta": {
+    "test_auc": 0.8968746666666667,
+    "test_acc": 0.8213333333333334,
+    "test_f1": 0.8252933507170795,
+    "test_precision": 0.8073979591836735,
+    "test_recall": 0.844,
+    "threshold": 0.48000000000000015
+  }
+}
