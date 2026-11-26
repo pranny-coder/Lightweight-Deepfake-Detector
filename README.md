@@ -1,7 +1,7 @@
-# DynForensic-96: Interpretable Handcrafted Features for Synthetic Face Detection (Final 20k Version)
+# DynForensic-92: Interpretable Handcrafted Features for Synthetic Face Detection (Final 20k Version)
 
 > **Lightweight, Non-Deep-Learning Face Forensics (20,000-Image Benchmark)**  
-> Interpretable handcrafted physics, perturbation stability, regional facial anatomy, and sequence-dynamics features for differentiating real photographs (**FFHQ**) vs. AI-generated faces (**StyleGAN v1**).
+> Interpretable handcrafted 92-D physics, perturbation stability, regional facial anatomy, and sequence-dynamics features for differentiating real photographs (**FFHQ**) vs. AI-generated faces (**StyleGAN v1**).
 
 ---
 
@@ -9,7 +9,7 @@
 
 - **Saved Model:** `models/dynforensic_96d_20k_optionA.joblib` (**37.83 MB** compressed)
 - **Architecture:** Val-Weighted Stacking Ensemble (`LogisticRegression` meta-learner over Tuned `HistGradientBoostingClassifier` + Tuned `MLPClassifier` + Tuned `ExtraTreesClassifier` + `CalibratedClassifierCV(LinearSVC)`, `StandardScaler`, tuned threshold `0.48`)
-- **Feature Representation:** **96-D family (92 aligned active features)** after removing dead constant `S__grad_orient_entropy` and aligning across extraction pipelines
+- **Feature Representation:** **92-D** (92 aligned active features across 11 forensic signal blocks)
 - **Dataset Split (20,000 images, stratified 70 / 15 / 15):**
   - **Train:** `14,000` | **Validation:** `3,000` | **Locked Test:** `3,000`
 
@@ -92,7 +92,7 @@ HF_HUB_DISABLE_XET=1 python src/build_20k_dataset.py
 
 ---
 
-## Feature Architecture (92 Aligned Active Features)
+## Feature Architecture (92-D Active Features)
 
 | Prefix | Count | Forensic Signal |
 |---|---:|---|
